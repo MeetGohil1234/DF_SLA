@@ -1,0 +1,4 @@
+# Tkinter, sqlite3, hashlib, os, pathlib, and subprocess are included with Python.
+# ExifTool, Autopsy, and The Sleuth Kit are external forensic tools.
+pandas
+reportlab
